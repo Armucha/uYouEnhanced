@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-950 text-gray-100 font-sans;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-gray-900;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-600 rounded;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-gray-900 rounded-xl border border-gray-800 p-5;
+  }
+
+  .btn-primary {
+    @apply bg-blue-600 hover:bg-blue-500 text-white px-4 py-2 rounded-lg font-medium transition-colors disabled:opacity-50;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-800 hover:bg-gray-700 text-gray-200 px-4 py-2 rounded-lg font-medium transition-colors;
+  }
+
+  .metric-value {
+    @apply text-3xl font-bold tabular-nums;
+  }
+
+  .metric-label {
+    @apply text-xs text-gray-400 uppercase tracking-wider;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2 py-0.5 rounded text-xs font-medium;
+  }
+
+  .badge-swim {
+    @apply bg-sky-500/20 text-sky-400;
+  }
+
+  .badge-bike {
+    @apply bg-orange-500/20 text-orange-400;
+  }
+
+  .badge-run {
+    @apply bg-green-500/20 text-green-400;
+  }
+
+  .badge-rest {
+    @apply bg-gray-500/20 text-gray-400;
+  }
+}
